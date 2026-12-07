@@ -1,10 +1,16 @@
 <div dir="rtl" align="right">
 
+<p align="center">
+  <img src="assets/icon.png" alt="أيقونة تطبيق نيّة" width="96" />
+</p>
+
 # نيّة (Niyyah) — مصحفك، أذانك، وسكينتك اليومية
 
-[[https://img.shields.io/badge/الإصدار-v1.0.0-111111?style=for-the-badge]](https://github.com/Mr-khaledfawzi/niyyah-app/releases/latest)
-[[https://img.shields.io/badge/أندرويد-7.0%2B-2e7d32?style=for-the-badge]](https://www.derasat.app/niyyah-apk)
-[[https://img.shields.io/badge/بدون%20إعلانات%20أو%20تتبّع-100%25%20مجاني-0d47a1?style=for-the-badge]](https://www.derasat.app/privacy-niyyah)
+<p>
+  <a href="https://github.com/Mr-khaledfawzi/niyyah-app/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.0-111111?style=for-the-badge" alt="Version v1.0.0" /></a>
+  <a href="https://www.derasat.app/niyyah-apk"><img src="https://img.shields.io/badge/Android-7.0%2B-2e7d32?style=for-the-badge" alt="Android 7.0+" /></a>
+  <a href="https://www.derasat.app/privacy-niyyah"><img src="https://img.shields.io/badge/Zero%20Ads-100%25%20Free-0d47a1?style=for-the-badge" alt="Zero Ads 100% Free" /></a>
+</p>
 
 تطبيق إسلامي هادئ لنظام أندرويد صُمّم بعناية بواجهة زجاجية نقية (الوضع الداكن OLED النقي والوضع النهاري الأندلسي)، ليجمع مصحف المدينة المنورة الكامل، التفاسير المعتمدة، التلاوات الصوتية المتزامنة، منبّه الأذان الكامل، حصن المسلم، وبطاقات «نيّة اليوم» — مجاناً بالكامل، بدون إعلانات، وبدون حسابات.
 
@@ -12,6 +18,19 @@
 - **صفحة التطبيق الرسمية:** [https://www.derasat.app/niyyah](https://www.derasat.app/niyyah)
 - **جميع الإصدارات:** [GitHub Releases](https://github.com/Mr-khaledfawzi/niyyah-app/releases)
 - **سياسة الخصوصية:** [https://www.derasat.app/privacy-niyyah](https://www.derasat.app/privacy-niyyah)
+
+---
+
+## لقطات من داخل التطبيق
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/screen1.png" alt="لقطة شاشة 1" width="220" /></td>
+    <td align="center"><img src="assets/screen2.png" alt="لقطة شاشة 2" width="220" /></td>
+    <td align="center"><img src="assets/screen3.png" alt="لقطة شاشة 3" width="220" /></td>
+    <td align="center"><img src="assets/screen4.png" alt="لقطة شاشة 4" width="220" /></td>
+  </tr>
+</table>
 
 ---
 
