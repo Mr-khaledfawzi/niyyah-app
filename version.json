@@ -1,0 +1,11 @@
+{
+  "latestVersionCode": 3,
+  "latestVersionName": "1.0.2",
+  "whatsNew": "• تحسين سرعة تشغيل وتحميل التلاوات مع تقليل استهلاك البيانات بشكل كبير.\n• إضافة صور القراء والمنشدين وتبديل القارئ الفوري من نفس الآية.\n• تطوير شاشة الضبط إلى مركز تحكم سريع مع زر التحقق اليدوي من التحديثات.\n• تحسين شاشة الأذان والتفسير المدمج داخل المصحف وتجربة حصن المسلم ونفحات.",
+  "downloadUrl": "https://www.derasat.app/niyyah-apk",
+  "forceUpdate": false,
+  "supportEnabled": false,
+  "supportCurrent": 0,
+  "supportGoal": 1000,
+  "supportLabel": "هدف دعم تطوير واستضافة تطبيق نيّة"
+}
